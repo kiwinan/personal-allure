@@ -1,0 +1,101 @@
+--- a/src/components/TapPaymentForm.tsx
++++ b/src/components/TapPaymentForm.tsx
+@@ -50,16 +50,18 @@ const TapPaymentFormBase: React.FC<TapPaymentFormProps> = ({
+ 
+     const executeFinalCharge = async (tokenData: TapPaymentResponse) => {
+         const N_STAMP = 'V34';
+-        console.log(`[${N_STAMP}] NUCLEAR HANDSHAKE:`, tokenData.id);
++        console.log(`[${N_STAMP}] PAYMENT HANDSHAKE:`, tokenData.id);
+ 
+-        // --- V34: HOST-ABSOLUTE NUCLEAR ROUTE ---
+-        const targetEndpoint = `${window.location.origin}/v34/create-charge?v=34&cb=${Date.now()}`;
++        // PHASE 1: Payment service only (no video analysis yet)
++        const PAYMENT_SERVICE = import.meta.env.VITE_PAYMENT_SERVICE_URL;
++        if (!PAYMENT_SERVICE) {
++            console.error('[PAYMENT] VITE_PAYMENT_SERVICE_URL not configured!');
++            brain.current.toast({
++                title: "Configuration Error",
++                description: "Payment service not configured. Please contact support.",
++                variant: "destructive"
++            });
++            brain.current.onError({ message: 'Payment service URL not configured', code: 'CONFIG_ERROR' });
++            return;
++        }
++
++        const targetEndpoint = `${PAYMENT_SERVICE}/api/v1/payments/create-charge`;
+ 
+         try {
+             console.log(`[${N_STAMP}] REQUEST -> ${targetEndpoint}`);
+@@ -72,20 +74,15 @@ const TapPaymentFormBase: React.FC<TapPaymentFormProps> = ({
+                 })
+             });
+ 
+             const contentType = response.headers.get("content-type");
+             if (!contentType || !contentType.includes("application/json")) {
+                 const text = await response.text();
+-                console.error(`[${N_STAMP}] ROUTING FAILURE [${response.status}]`);
+-                console.error(`[${N_STAMP}] Server Response Start:`, text.substring(0, 1000));
+-
+-                let msg = `Server returned HTML [${response.status}]. Critical Proxy Block.`;
+-                if (text.includes('<!DOCTYPE html>')) {
+-                    msg = `V34 Deployment Failure. Proxy is serving index.html instead of Node API.`;
+-                }
+-                throw new Error(`${N_STAMP}: ${msg}`);
++                console.error(`[${N_STAMP}] RESPONSE ERROR [${response.status}]`, text.substring(0, 500));
++                throw new Error('Payment service returned invalid response. Please try again.');
+             }
+ 
+             const data = await response.json();
+-            if (!response.ok || !data.success) throw new Error(data.error || 'Payment Engine Rejection');
++            console.log(`[${N_STAMP}] RESPONSE:`, { success: data.success, status: data.status, hasToken: !!data.access_token });
++
++            // Handle error responses (FastAPI format)
++            if (!response.ok || !data.success) {
++                const errorMsg = data.detail || data.error || 'Payment processing failed';
++                console.error(`[${N_STAMP}] PAYMENT FAILED:`, errorMsg);
++                throw new Error(errorMsg);
++            }
++
++            console.log(`[${N_STAMP}] ✅ PAYMENT SUCCESS`);
++
++            // Store access token for future video analysis integration
++            if (data.access_token) {
++                localStorage.setItem('access_token', data.access_token);
++                localStorage.setItem('payment_charge_id', data.chargeId);
++                localStorage.setItem('payment_timestamp', new Date().toISOString());
++                console.log(`[${N_STAMP}] ✅ Access token stored`);
++            }
+ 
+-            console.log(`[${N_STAMP}] SUCCESS: TRANSACTION CAPTURED`);
+             setIsProcessing(false);
++            
++            // Show success message
++            brain.current.toast({
++                title: "Payment Successful!",
++                description: "Your payment has been processed successfully.",
++                variant: "default"
++            });
++
+             brain.current.onSuccess({ ...tokenData, ...data });
++
+         } catch (err: any) {
+-            console.error(`[${N_STAMP}] CRASH:`, err);
++            console.error(`[${N_STAMP}] ERROR:`, err);
+             setIsProcessing(false);
+             setStatus("Ready");
+-            brain.current.toast({ title: "Secure Portal Alert", description: err.message, variant: "destructive" });
+-            brain.current.onError({ message: err.message, code: 'CHARGE_FAILED' });
++            
++            brain.current.toast({ 
++                title: "Payment Error", 
++                description: err.message || 'An error occurred. Please try again.', 
++                variant: "destructive" 
++            });
++            
++            brain.current.onError({ 
++                message: err.message || 'Payment failed', 
++                code: 'CHARGE_FAILED' 
++            });
+         }
+     };
+

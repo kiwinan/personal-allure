@@ -1,0 +1,49 @@
+{
+  "name": "IrisAthena - Clinical Facial Analysis AI",
+  "short_name": "IrisAthena",
+  "description": "Clinical-grade AI facial and dental analysis platform for aesthetic medicine, orthodontics, and rhinoplasty planning",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030405",
+  "theme_color": "#030405",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/iris-symbol-glow.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/iris-symbol-glow.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["medical", "health", "productivity"],
+  "screenshots": [
+    {
+      "src": "/feature-pro.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Start Analysis",
+      "short_name": "Analyze",
+      "description": "Start a new facial analysis",
+      "url": "/",
+      "icons": [{ "src": "/iris-symbol-glow.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Pricing",
+      "short_name": "Pricing",
+      "description": "View pricing plans",
+      "url": "/pricing",
+      "icons": [{ "src": "/iris-symbol-glow.png", "sizes": "96x96" }]
+    }
+  ]
+}
+

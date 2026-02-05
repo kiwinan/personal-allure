@@ -1,0 +1,34 @@
+# IrisAthena SEO-Optimized robots.txt
+
+# Major Search Engines - Full Access
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+
+# Social Media Bots - Full Access for Rich Previews
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# All Other Bots
+User-agent: *
+Allow: /
+
+# Disallow Sensitive Areas
+Disallow: /api/
+Disallow: /admin/
+
+# Sitemaps
+Sitemap: https://irisathena.co/sitemap.xml

@@ -1,0 +1,456 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    /* Fog white #f7f8fb */
+    --foreground: 222 47% 11%;
+    /* Ink #0b1220 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 222 47% 11%;
+    /* Ink as primary */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 217 91% 95%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 210 95% 62%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens for Personal Allure */
+    --hero-gradient-from: 210 95% 62%;
+    --hero-gradient-to: 210 95% 88%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Prismatic Clinical Tokens */
+    --ink-900: 222 47% 11%;
+    --prism-gradient: linear-gradient(90deg, hsl(var(--prism-cyan)), hsl(var(--prism-violet)), hsl(var(--prism-magenta)));
+
+    /* Prism Accents - Personal Allure (Warmer, Softer Palette) */
+    --prism-cyan: 200 90% 58%;
+    /* #2DD4BF - Warmer teal/cyan blend */
+    --prism-cyan-text: 200 90% 38%;
+    /* Darker for text accessibility on light mode */
+    --prism-cyan-glow: 200 90% 72%;
+    /* Glow halo effect */
+    
+    --prism-violet: 270 75% 68%;
+    /* #A78BFA - Warmer purple with rose undertones */
+    --prism-violet-glow: 270 75% 78%;
+    /* Glow effect */
+    
+    --prism-magenta: 330 80% 62%;
+    /* #F472B6 - Softer rose-pink accent */
+    --prism-magenta-deep: 330 80% 48%;
+    /* Deeper variant */
+    
+    /* Personal Allure Blue (Warmer Primary Color) */
+    --clinical-blue: 210 95% 62%;
+    /* #5BA3FF - Warmer sky blue */
+    --clinical-blue-light: 210 95% 78%;
+    /* Lighter variant */
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+      --sidebar-ring: 210 95% 62%;
+  }
+
+  .dark {
+    --background: 222 47% 4%;
+    /* LEVEL 0: Deepest Void */
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 10%;
+    /* LEVEL 1: Floating Surface (Brighter than BG) */
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222 47% 11%;
+
+    --secondary: 217 33% 15%;
+    /* LEVEL 2: Distinct Element */
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 15%;
+    /* LEVEL 2: Inset Panels (Brighter than Card) */
+    --muted-foreground: 215 20% 70%;
+
+    --accent: 217 33% 15%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 20%;
+    /* High visibility border */
+    --input: 217 33% 20%;
+    --ring: 210 95% 62%;
+
+    --hero-gradient-from: 210 95% 62%;
+    --hero-gradient-to: 210 33% 20%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    /* Prism Accents Dark Mode - Personal Allure Warmer Glow */
+    --prism-cyan: 200 95% 63%;
+    /* Warmer teal for dark mode */
+    --prism-cyan-text: 200 95% 53%;
+    --prism-cyan-glow: 200 95% 78%;
+    
+    --prism-violet: 270 80% 73%;
+    /* Warmer purple with rose */
+    --prism-violet-glow: 270 80% 83%;
+    
+    --prism-magenta: 330 85% 68%;
+    /* Softer rose-pink */
+    --prism-magenta-deep: 330 85% 53%;
+    
+    --clinical-blue: 210 98% 68%;
+    /* Warmer sky blue for dark */
+    --clinical-blue-light: 210 98% 83%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+      --sidebar-ring: 210 95% 62%;
+  }
+}
+
+@layer utilities {
+  /* AI Orb-Inspired Glow Effects */
+  .glow-cyan {
+    box-shadow: 0 0 24px hsla(var(--prism-cyan), 0.5);
+  }
+  
+  .glow-purple {
+    box-shadow: 0 0 24px hsla(var(--prism-violet), 0.4);
+  }
+  
+  .glow-magenta {
+    box-shadow: 0 0 24px hsla(var(--prism-magenta), 0.3);
+  }
+  
+  .glow-clinical {
+    box-shadow: 0 0 32px hsla(var(--clinical-blue), 0.4);
+  }
+  
+  /* Pulsing glow animation */
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 0.6;
+      transform: scale(1);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.02);
+    }
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 3s ease-in-out infinite;
+  }
+  
+  /* Orbital ring rotation */
+  @keyframes rotate-orbital {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  
+  .animate-orbital {
+    animation: rotate-orbital 20s linear infinite;
+  }
+  
+  .hero-aurora {
+    background:
+      radial-gradient(600px 400px at 15% 20%, hsl(var(--prism-cyan) / 0.10) 0%, transparent 60%),
+      radial-gradient(520px 360px at 70% 25%, hsl(var(--prism-violet) / 0.08) 0%, transparent 62%),
+      radial-gradient(520px 360px at 55% 65%, hsl(var(--prism-magenta) / 0.05) 0%, transparent 66%),
+      linear-gradient(to bottom, transparent, hsl(var(--background)));
+    /* Adjusted for subtle deep ink vibe */
+  }
+
+  .prismatic-thread {
+    height: 1px;
+    width: 100%;
+    background: linear-gradient(90deg, transparent 0%, hsl(var(--prism-cyan) / 0.5) 30%, hsl(var(--prism-violet) / 0.5) 50%, hsl(var(--prism-magenta) / 0.5) 70%, transparent 100%);
+    opacity: 0.7;
+  }
+
+  /* Glass Engineered Card */
+  /* Glass Engineered Card - Theme Aware */
+  .glass-engineered {
+    @apply border backdrop-blur-sm shadow-sm transition-all duration-300;
+    /* Light Mode Default */
+    background: rgba(255, 255, 255, 0.8);
+    border-color: rgba(15, 23, 42, 0.08);
+    /* Ink-900 at low opacity for crispness */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  }
+
+  .dark .glass-engineered {
+    background: rgba(255, 255, 255, 0.03);
+    /* Very subtle lighten on top of bg-card */
+    border-color: rgba(255, 255, 255, 0.12);
+    /* Crisp white border for dark mode */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+  }
+
+  /* Crisp Output, Prismatic Halo Pattern - Enterprise Grade */
+  /* Container */
+  /* Crisp Output, Prismatic Halo Pattern - Enterprise Grade */
+  /* Container - Positioning Context Only */
+  .heroCard {
+    position: relative;
+    border-radius: 18px;
+    /* No overflow hidden - let the halo bleed */
+    /* No background here - moved to content */
+  }
+
+  /* AI Orb-Inspired Prismatic Halo BEHIND the card */
+  .heroCard::before {
+    content: "";
+    position: absolute;
+    inset: -30px;
+    background: radial-gradient(60% 60% at 20% 10%, rgba(56, 189, 248, 0.22), transparent 60%),
+      radial-gradient(55% 55% at 80% 30%, rgba(168, 85, 247, 0.20), transparent 60%),
+      radial-gradient(55% 55% at 55% 90%, rgba(236, 72, 153, 0.16), transparent 60%);
+    filter: blur(18px);
+    opacity: 1;
+    z-index: 0;
+  }
+
+  /* Content Wrapper - The Actual Card Surface */
+  /* Content Wrapper - The Actual Card Surface */
+  .heroCardContent {
+    position: relative;
+    z-index: 1;
+    background: #ffffff;
+    /* Nuclear Option: Solid White - No Transparency */
+    border: 1px solid rgba(15, 23, 42, 0.22);
+    /* Crisper border for light mode */
+    box-shadow:
+      0 30px 80px -10px rgba(2, 6, 23, 0.18),
+      /* Deeper shadow */
+      0 4px 12px -2px rgba(2, 6, 23, 0.10);
+    /* Near-contact */
+    border-radius: 18px;
+    overflow: hidden;
+  }
+
+  /* Dark mode variant */
+  .dark .heroCardContent {
+    @apply bg-card;
+    /* Use the System Token */
+    /* background: #020617; */
+    /* Removed hardcoded value */
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    /* High-Luma Border */
+    box-shadow:
+      0 0 0 1px rgba(56, 189, 248, 0.1),
+      /* Cyan rim light */
+      0 30px 60px -12px rgba(0, 0, 0, 0.9);
+    /* Void-black shadow */
+  }
+
+  /* Prismatic Top Edge Highlight (Enterprise Signature) */
+  .heroCardContent::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(56, 189, 248, 0.8) 20%,
+        rgba(168, 85, 247, 0.8) 50%,
+        rgba(236, 72, 153, 0.8) 80%,
+        transparent 100%);
+    /* Boosted opacity for visibility */
+    z-index: 2;
+    pointer-events: none;
+    opacity: 0.8;
+  }
+
+  .prism-edge {
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .prism-edge::after {
+    content: "";
+    position: absolute;
+    inset: -1px;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(90deg, hsl(var(--prism-cyan)), hsl(var(--prism-violet)), hsl(var(--prism-magenta)));
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    opacity: 0.5;
+    pointer-events: none;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+    /* Start invisible */
+  }
+
+  .delay-100 {
+    animation-delay: 100ms;
+  }
+
+  .delay-200 {
+    animation-delay: 200ms;
+  }
+
+  .delay-300 {
+    animation-delay: 300ms;
+  }
+
+  .delay-500 {
+    animation-delay: 500ms;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Shimmer Animation */
+  @keyframes shimmer {
+    from {
+      background-position: 0 0;
+    }
+
+    to {
+      background-position: -200% 0;
+    }
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(to right, transparent 0%, rgba(255, 255, 255, 0.4) 50%, transparent 100%);
+    background-size: 200% 100%;
+    animation: shimmer 2.5s infinite linear;
+  }
+
+  .animate-pulse-slow {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  /* GENIUS MODE: 3D Holographic Tilt Support */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  /* Scanner Beam Animation */
+  @keyframes scanline {
+    0% {
+      transform: translateY(-100%);
+      opacity: 0;
+    }
+
+    10% {
+      opacity: 1;
+    }
+
+    90% {
+      opacity: 1;
+    }
+
+    100% {
+      transform: translateY(500%);
+      opacity: 0;
+    }
+  }
+
+  .animate-scanline {
+    animation: scanline 4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    background: linear-gradient(to bottom,
+        transparent,
+        rgba(56, 189, 248, 0.1) 50%,
+        rgba(168, 85, 247, 0.4) 95%,
+        rgba(236, 72, 153, 0.6) 100%);
+    box-shadow: 0 4px 20px rgba(168, 85, 247, 0.4);
+  }
+}

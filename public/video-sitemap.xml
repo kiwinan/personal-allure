@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Main Demo Video -->
+  <url>
+    <loc>https://www.irisathena.co/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.irisathena.co/videos/hero-demo-poster.jpg</video:thumbnail_loc>
+      <video:title>IrisAthena Clinical Facial Analysis AI Demo</video:title>
+      <video:description>Watch how IrisAthena's clinical-grade AI analyzes facial and dental features in real-time. See 491 landmark detection, reliability gating, and IPD-calibrated precision measurements for aesthetic medicine, orthodontics, and rhinoplasty planning.</video:description>
+      <video:content_loc>https://www.irisathena.co/videos/hero-demo-optimized.mp4</video:content_loc>
+      <video:duration>150</video:duration>
+      <video:publication_date>2026-01-31T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:view_count>0</video:view_count>
+      <video:tags>clinical facial analysis, AI facial analysis, facial and dental analysis, aesthetic consultation AI, orthodontic facial analysis, smile analysis AI, rhinoplasty planning AI, reliability gating, IPD calibration, 491 landmarks</video:tags>
+      <video:category>Medical</video:category>
+    </video:video>
+  </url>
+
+  <!-- Mobile Demo Video -->
+  <url>
+    <loc>https://www.irisathena.co/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://www.irisathena.co/videos/hero-demo-poster.jpg</video:thumbnail_loc>
+      <video:title>IrisAthena Mobile Demo - Clinical Facial Analysis on Smartphone</video:title>
+      <video:description>See how IrisAthena works on mobile devices. Clinical-grade AI facial analysis directly from your smartphone camera with real-time landmark detection and reliability gating.</video:description>
+      <video:content_loc>https://www.irisathena.co/videos/hero-demo-mobile.mp4</video:content_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-01-31T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+      <video:tags>mobile facial analysis, smartphone AI, clinical AI mobile, facial analysis app</video:tags>
+      <video:category>Medical</video:category>
+    </video:video>
+  </url>
+
+</urlset>
+

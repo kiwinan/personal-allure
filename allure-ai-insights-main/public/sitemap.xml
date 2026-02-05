@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Homepage -->
+  <url>
+    <loc>https://irisathena.co/</loc>
+    <lastmod>2026-01-31</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://irisathena.co/feature-pro.png</image:loc>
+      <image:title>IrisAthena Clinical Facial Analysis Platform</image:title>
+      <image:caption>Clinical-grade AI facial analysis with reliability gating</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://irisathena.co/feature-3d.png</image:loc>
+      <image:title>3D Facial Mesh with 491 Landmarks</image:title>
+      <image:caption>Dense facial landmarking for clinical analysis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://irisathena.co/feature-dental.png</image:loc>
+      <image:title>AI Smile and Dental Analysis</image:title>
+      <image:caption>Clinical smile assessment interface</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://irisathena.co/videos/hero-demo-poster.jpg</image:loc>
+      <image:title>IrisAthena Clinical AI Demo Video Thumbnail</image:title>
+      <image:caption>Watch IrisAthena's clinical-grade AI facial analysis in action</image:caption>
+    </image:image>
+  </url>
+
+  <!-- Pricing Page -->
+  <url>
+    <loc>https://irisathena.co/pricing</loc>
+    <lastmod>2026-01-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://irisathena.co/privacy</loc>
+    <lastmod>2026-01-31</lastmod>
+    <changefreq>quarterly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://irisathena.co/terms</loc>
+    <lastmod>2026-01-31</lastmod>
+    <changefreq>quarterly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>

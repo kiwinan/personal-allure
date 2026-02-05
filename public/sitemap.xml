@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" 
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  
+  <!-- Homepage (English) -->
+  <url>
+    <loc>https://www.irisathena.co/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.irisathena.co/feature-pro.png</image:loc>
+      <image:title>IrisAthena Clinical Facial Analysis Platform</image:title>
+      <image:caption>Clinical-grade AI facial analysis with reliability gating</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.irisathena.co/feature-3d.png</image:loc>
+      <image:title>3D Facial Mesh with 491 Landmarks</image:title>
+      <image:caption>Dense facial landmarking for clinical analysis</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.irisathena.co/feature-dental.png</image:loc>
+      <image:title>AI Smile and Dental Analysis</image:title>
+      <image:caption>Clinical smile assessment interface</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.irisathena.co/videos/hero-demo-poster.jpg</image:loc>
+      <image:title>IrisAthena Clinical AI Demo Video Thumbnail</image:title>
+      <image:caption>Watch IrisAthena's clinical-grade AI facial analysis in action</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.irisathena.co/videos/hero-demo-poster.jpg</video:thumbnail_loc>
+      <video:title>IrisAthena Clinical Facial Analysis AI Demo</video:title>
+      <video:description>Watch how IrisAthena's clinical-grade AI analyzes facial and dental features with 491 landmark detection and reliability gating</video:description>
+      <video:content_loc>https://www.irisathena.co/videos/hero-demo-optimized.mp4</video:content_loc>
+      <video:duration>150</video:duration>
+      <video:publication_date>2026-01-31T00:00:00+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:requires_subscription>no</video:requires_subscription>
+    </video:video>
+  </url>
+
+  <!-- Homepage (Arabic) -->
+  <url>
+    <loc>https://www.irisathena.co/ar/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Hub Pages - SEO Critical -->
+  <url>
+    <loc>https://www.irisathena.co/smile-design-ai</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.irisathena.co/facial-dental-midline</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.irisathena.co/clinical-facial-analysis</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.irisathena.co/api</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Pricing Page -->
+  <url>
+    <loc>https://www.irisathena.co/pricing</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- About Page -->
+  <url>
+    <loc>https://www.irisathena.co/about</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Contact Page -->
+  <url>
+    <loc>https://www.irisathena.co/contact</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://www.irisathena.co/privacy</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Terms of Service -->
+  <url>
+    <loc>https://www.irisathena.co/terms</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Medical Disclaimer -->
+  <url>
+    <loc>https://www.irisathena.co/medical-disclaimer</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- Arabic Language Pages -->
+  <url>
+    <loc>https://www.irisathena.co/ar/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/pricing</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/about</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/contact</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/clinical-facial-analysis</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/smile-design-ai</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ar/facial-dental-midline</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Geo-Targeted Pages (US, Canada, Arab World) -->
+  <url>
+    <loc>https://www.irisathena.co/us/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ca/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/ae/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/sa/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.irisathena.co/jo/</loc>
+    <lastmod>2026-02-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+</urlset>

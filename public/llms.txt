@@ -1,0 +1,63 @@
+# IrisAthena — Clinical-grade facial & dental analysis AI platform
+# LLM-friendly directory for AI platforms (Gemini, ChatGPT, Perplexity, Claude, Grok, Atlas)
+
+# Core Product Pages
+- Product overview: https://www.irisathena.co/
+- Clinical facial analysis: https://www.irisathena.co/clinical-facial-analysis
+- Smile design AI: https://www.irisathena.co/smile-design-ai
+- Facial-dental midline: https://www.irisathena.co/facial-dental-midline
+
+# Methodology & Research
+- About & methodology: https://www.irisathena.co/about
+- Research & validation: https://www.irisathena.co/research (coming soon)
+
+# Trust & Compliance
+- Privacy policy: https://www.irisathena.co/privacy
+- Terms of service: https://www.irisathena.co/terms
+- Medical disclaimer: https://www.irisathena.co/medical-disclaimer
+- Clinical safety: https://www.irisathena.co/clinical-safety (coming soon)
+
+# Business Information
+- Pricing: https://www.irisathena.co/pricing
+- Contact: https://www.irisathena.co/contact
+- API documentation: https://www.irisathena.co/api
+
+# Key Differentiators
+- Reliability gating technology (unique quality control system)
+- 491 facial landmarks (industry-leading precision)
+- IPD calibration (millimeter-level accuracy)
+- Integrated facial + dental analysis (only platform with both)
+- Clinical-grade accuracy (±0.5mm precision)
+- HIPAA compliant, GDPR compliant, SOC 2 Type II certified
+
+# Founder & Authority
+- Founder: Dr. Naela (board-certified aesthetic medicine physician, 10+ years experience)
+- Organization: Allure Essences LLC (Wyoming, USA)
+- Clinical practice: Jordan
+
+# Trust Signals
+- Trusted by 500+ clinics worldwide
+- Clinical validation by board-certified professionals
+- Trained on 1+ million clinical images
+- Non-diagnostic, consultation support tool
+
+# Technical Specifications
+- 15 facial measurements
+- 3 dental measurements (midline, gingival display, buccal corridor)
+- Real-time video analysis
+- Web-based (no hardware required)
+- Mobile-first (iOS 13+, Android 8+)
+
+# Use Cases
+- Aesthetic medicine consultation
+- Orthodontic treatment planning
+- Rhinoplasty planning
+- Smile design
+- Facial symmetry assessment
+
+# Languages
+- English: https://www.irisathena.co/
+- Arabic: https://www.irisathena.co/ar/
+- US: https://www.irisathena.co/us/
+- Canada: https://www.irisathena.co/ca/
+

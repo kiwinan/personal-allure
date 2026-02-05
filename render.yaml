@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: irisathena-frontend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: rm -rf dist && npm install --include=dev && npm run build
+    startCommand: node server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: production
+      - key: NODE_VERSION
+        value: "18"
+      - key: VITE_TAP_PUBLIC_KEY
+        sync: false
+      - key: VITE_BACKEND_URL
+        sync: false

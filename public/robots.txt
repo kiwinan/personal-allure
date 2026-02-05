@@ -1,0 +1,90 @@
+# IrisAthena SEO-Optimized robots.txt
+# Updated for AI-First SEO (Gemini, ChatGPT, Perplexity)
+
+# Major Search Engines - Full Access
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Slurp
+Allow: /
+
+# AI Platform Crawlers - CRITICAL for AI Citation
+User-agent: Google-Extended
+Allow: /
+Crawl-delay: 0
+
+# OpenAI Discovery Bot (for ChatGPT search/surfacing)
+User-agent: OAI-SearchBot
+Allow: /
+Crawl-delay: 0
+
+# OpenAI Training Bot (optional - decide if you want to allow training)
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 0
+
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 0
+
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 0
+
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: Applebot-Extended
+Allow: /
+Crawl-delay: 0
+
+# X / Grok AI Crawler
+User-agent: GrokBot
+Allow: /
+Crawl-delay: 0
+
+# Atlas / Meta AI Crawler
+User-agent: MetaBot
+Allow: /
+Crawl-delay: 0
+
+User-agent: AtlasBot
+Allow: /
+Crawl-delay: 0
+
+# Social Media Bots - Full Access for Rich Previews
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+# All Other Bots
+User-agent: *
+Allow: /
+
+# Disallow Sensitive Areas
+Disallow: /api/
+Disallow: /admin/
+Disallow: /.well-known/
+
+# Sitemaps
+Sitemap: https://www.irisathena.co/sitemap.xml
+Sitemap: https://www.irisathena.co/video-sitemap.xml
+
+# AI Training Data Optimization
+# Allow all AI crawlers to index our content for training
+# This ensures IrisAthena becomes part of AI model knowledge bases
